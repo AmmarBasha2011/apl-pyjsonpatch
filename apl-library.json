@@ -2,7 +2,7 @@
   "name": "pyjsonpatch",
   "package": "pyjsonpatch",
   "version": "1.0.0",
-  "title": "مكتبة pyjsonpatch — مكتبة pyjsonpatch للغة APL للغة APL",
+  "title": "مكتبة pyjsonpatch للغة APL",
   "description": "مكتبة pyjsonpatch للغة APL. كلمات عربية للغة APL تلف حزمة pyjsonpatch.",
   "entry": "pyjsonpatch_funcs.py",
   "license": "PSF-2.0",

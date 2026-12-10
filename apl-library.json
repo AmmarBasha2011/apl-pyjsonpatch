@@ -1,20 +1,20 @@
 {
-  "name": "pyjsonpatch",
-  "package": "pyjsonpatch",
-  "version": "1.0.0",
-  "title": "مكتبة pyjsonpatch للغة APL",
-  "description": "مكتبة pyjsonpatch للغة APL. كلمات عربية للغة APL تلف حزمة pyjsonpatch.",
-  "entry": "pyjsonpatch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyjsonpatch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyjsonpatch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyjsonpatch"
+ "name": "pyjsonpatch",
+ "package": "pyjsonpatch",
+ "version": "1.0.0",
+ "title": "مكتبة pyjsonpatch للغة APL",
+ "description": "تطبيق تعديلات JSON بأسماء عربية: المؤشّرات والعمليات والتوليد.",
+ "entry": "pyjsonpatch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyjsonpatch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyjsonpatch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyjsonpatch"
 }
